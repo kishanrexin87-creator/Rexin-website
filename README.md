@@ -1,26 +1,37 @@
-# REXIN website — first build
 
-A responsive, static website starter for the REXIN parent brand and product ecosystem.
+# REXIN
 
-## Files
-- `index.html` — page structure and content
-- `styles.css` — visual design and responsive layouts
-- `script.js` — mobile navigation and current year
+### Technology. Reimagined.
 
-## Preview locally
-Open `index.html` in a modern browser. No build tools or package installation are required.
+REXIN is a technology ecosystem bringing together operating systems, artificial intelligence, Android experiences, digital platforms and experimental technologies.
 
-## Before publishing
-1. Replace `hello@rexin.example` in `index.html` with an email address you control, or remove the contact link until one exists.
-2. Review product descriptions and development-status labels. ASTRA and REDWIND are presented as concepts/in development, not released ROMs.
-3. Add official logo assets and product screenshots when ready.
-4. Test the site on mobile and desktop.
+## Ecosystem
 
-## Publish on Cloudflare Pages
-1. Create a Cloudflare account.
-2. Create a Pages project and choose **Direct Upload**.
-3. Upload the contents of this folder (not the ZIP file itself, if the dashboard asks for the site files).
-4. Cloudflare will publish the site on a `*.pages.dev` address.
-5. A custom domain can be connected later.
+### REXIN AI
+- GRACIOUS AI
 
-This is a static front-end foundation. It does not yet include user accounts, downloads, a CMS, a backend, or ROM hosting.
+### REXIN OS
+- AKRAM OS
+- ASTRA — Custom Android ROM
+- REDWIND — Lightweight Android ROM
+
+### REXIN DIGITAL
+Digital products, websites and platforms.
+
+### REXIN LABS
+Research, experiments and emerging technologies.
+
+## Website
+
+The REXIN website is built with:
+- HTML5
+- CSS3
+- JavaScript
+
+## Design
+
+Dark sci-fi aesthetic with glass-inspired surfaces, responsive layouts and adaptive light/dark appearance.
+
+## Project status
+
+Website development in progress.
