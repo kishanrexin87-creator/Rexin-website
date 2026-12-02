@@ -1,92 +1,133 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080d18">
-  <meta name="description" content="REXIN — Technology. Reimagined. An independent technology ecosystem.">
+  <meta name="description" content="REXIN is an independent technology ecosystem exploring operating systems, artificial intelligence, software and digital experiences.">
   <title>REXIN — Technology. Reimagined.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <a class="logo" href="#home">REXIN<span>.</span></a>
-    <nav>
-      <a href="#ecosystem">Ecosystem</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="REXIN home">
+      <span class="brand-mark">R</span><span>REXIN</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="#ecosystem">Ecosystem</a><a href="#about">About</a><a href="#vision">Our direction</a><a class="nav-cta" href="#contact">Get in touch <span>↗</span></a>
     </nav>
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div class="eyebrow">INDEPENDENT TECHNOLOGY ECOSYSTEM</div>
-      <h1>Technology.<br><span>Reimagined.</span></h1>
-      <p>One ecosystem. Many innovations. Discover a growing world of operating systems, artificial intelligence and digital experiences.</p>
-      <a class="button" href="#ecosystem">EXPLORE REXIN ↗</a>
-      <div class="orb">R</div>
-    </section>
-
-    <section id="ecosystem">
-      <div class="eyebrow">THE REXIN ECOSYSTEM</div>
-      <h2>One brand.<br>Many possibilities.</h2>
-
-      <article>
-        <h3>REXIN AI</h3>
-        <p>Artificial intelligence, intelligent tools and local-first experiences.</p>
-        <span>GRACIOUS AI · AI RESEARCH</span>
-      </article>
-
-      <article>
-        <h3>REXIN OS</h3>
-        <p>Operating systems for desktop and mobile devices.</p>
-        <span>AKRAM OS · ASTRA · REDWIND</span>
-      </article>
-
-      <article>
-        <h3>REXIN DIGITAL</h3>
-        <p>Websites, applications and digital platforms.</p>
-      </article>
-
-      <article>
-        <h3>REXIN LABS</h3>
-        <p>Research, experimentation and future technologies.</p>
-      </article>
-    </section>
-
-    <section class="mobile" id="roms">
-      <div class="eyebrow">REXIN OS / ANDROID</div>
-      <h2>Meet the mobile family.</h2>
-      <div class="rom">
-        <h3>ASTRA</h3>
-        <p>A premium, refined and feature-rich custom Android ROM.</p>
-        <small>CONCEPT / IN DEVELOPMENT</small>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> INDEPENDENT TECHNOLOGY ECOSYSTEM</div>
+        <h1>Technology.<br><span>Reimagined.</span></h1>
+        <p class="hero-lede">One ecosystem for bold ideas, intelligent systems and experiences that move technology forward.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#ecosystem">Explore the ecosystem <span>↗</span></a>
+          <a class="button button-quiet" href="#about">Discover REXIN</a>
+        </div>
+        <div class="hero-footnote"><span class="line"></span> BUILT FOR WHAT'S NEXT</div>
       </div>
-      <div class="rom red">
-        <h3>REDWIND</h3>
-        <p>A lightweight, responsive and efficient custom Android ROM.</p>
-        <small>CONCEPT / IN DEVELOPMENT</small>
+      <div class="hero-art" aria-label="Abstract REXIN orbital brand artwork">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="core"><span>R</span></div>
+        <div class="orbit-dot dot-a"></div><div class="orbit-dot dot-b"></div><div class="orbit-dot dot-c"></div>
+        <div class="art-label label-top">SYSTEMS / INTELLIGENCE</div>
+        <div class="art-label label-bottom">A CONNECTED FUTURE</div>
       </div>
     </section>
 
-    <section id="about">
-      <div class="eyebrow">ABOUT REXIN</div>
-      <h2>Building technology with purpose.</h2>
-      <p>REXIN brings ambitious technology projects together under one parent identity. Each product keeps its own identity while contributing to a connected ecosystem.</p>
+    <section class="ticker" aria-label="REXIN focus areas">
+      <div>OPERATING SYSTEMS <i>✳</i> ARTIFICIAL INTELLIGENCE <i>✳</i> SOFTWARE <i>✳</i> DIGITAL EXPERIENCES <i>✳</i> RESEARCH & DEVELOPMENT <i>✳</i></div>
     </section>
 
-    <section id="contact">
-      <div class="eyebrow">THE NEXT CHAPTER</div>
-      <h2>Technology has no boundaries.</h2>
-      <p>Welcome to REXIN. Technology. Reimagined.</p>
+    <section class="section ecosystem" id="ecosystem">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE REXIN ECOSYSTEM</div><h2>Different ideas.<br><span>One direction.</span></h2></div>
+        <p>REXIN is the parent brand. Its products keep their own identities while sharing a common commitment to thoughtful engineering and useful innovation.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card card-ai">
+          <div class="card-top"><span class="card-index">01 / INTELLIGENCE</span><span class="card-symbol">✳</span></div>
+          <div class="product-icon">◎</div>
+          <h3>REXIN AI</h3>
+          <p>Intelligent tools, local-first experiences and AI research designed around usefulness, privacy and user control.</p>
+          <div class="product-tags"><span>GRACIOUS AI</span><span>AI research</span></div>
+          <a href="#contact" class="text-link">Explore the direction <b>↗</b></a>
+        </article>
+        <article class="product-card card-os">
+          <div class="card-top"><span class="card-index">02 / OPERATING SYSTEMS</span><span class="card-symbol">⌘</span></div>
+          <div class="product-icon">◈</div>
+          <h3>REXIN OS</h3>
+          <p>Operating-system experiences across desktop and mobile, from custom Linux distributions to Android ROMs.</p>
+          <div class="product-tags"><span>AKRAM OS</span><span>ASTRA</span><span>REDWIND</span></div>
+          <a href="#roms" class="text-link">Discover the OS family <b>↗</b></a>
+        </article>
+        <article class="product-card card-digital">
+          <div class="card-top"><span class="card-index">03 / DIGITAL</span><span class="card-symbol">⌁</span></div>
+          <div class="product-icon">▱</div>
+          <h3>REXIN DIGITAL</h3>
+          <p>Websites, applications and digital services shaped around real needs and clear experiences.</p>
+          <div class="product-tags"><span>Web</span><span>Applications</span><span>Platforms</span></div>
+          <a href="#contact" class="text-link">Explore digital work <b>↗</b></a>
+        </article>
+        <article class="product-card card-labs">
+          <div class="card-top"><span class="card-index">04 / RESEARCH</span><span class="card-symbol">⌬</span></div>
+          <div class="product-icon">✳</div>
+          <h3>REXIN LABS</h3>
+          <p>A space for experimentation, prototypes and the engineering work behind future products.</p>
+          <div class="product-tags"><span>Experiments</span><span>Development</span></div>
+          <a href="#vision" class="text-link">See our direction <b>↗</b></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section mobile-family" id="roms">
+      <div class="section-heading">
+        <div><div class="eyebrow">REXIN OS / MOBILE</div><h2>Two ROMs.<br><span>Two experiences.</span></h2></div>
+        <p>ASTRA and REDWIND are planned as distinct custom Android ROM identities within REXIN OS. Their device support and release details will be published as development progresses.</p>
+      </div>
+      <div class="rom-grid">
+        <article class="rom-card astra">
+          <div class="rom-visual"><div class="planet"></div><div class="rom-orbit"></div><span class="rom-code">RX / A</span></div>
+          <div class="rom-info"><div class="eyebrow">PREMIUM EXPERIENCE</div><h3>ASTRA</h3><p>A refined, feature-rich Android experience focused on personalisation, polish and advanced capabilities.</p><span class="status">CONCEPT / IN DEVELOPMENT</span></div>
+        </article>
+        <article class="rom-card redwind">
+          <div class="rom-visual"><div class="wind-shape"></div><div class="wind-shape second"></div><span class="rom-code">RX / R</span></div>
+          <div class="rom-info"><div class="eyebrow">LIGHTWEIGHT EXPERIENCE</div><h3>REDWIND</h3><p>A streamlined Android experience with an emphasis on responsiveness, efficiency and practical performance.</p><span class="status">CONCEPT / IN DEVELOPMENT</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-mark">R<span>.</span></div>
+      <div class="about-copy"><div class="eyebrow">WHY REXIN EXISTS</div><h2>Build technology<br>with <span>purpose.</span></h2><p>REXIN brings a growing collection of technology projects under one parent identity. Each product can have its own character, audience and direction—while contributing to a wider ecosystem.</p><p>We believe technology should be understandable, useful and shaped with care. Our work spans operating systems, artificial intelligence, software and digital infrastructure.</p></div>
+    </section>
+
+    <section class="section principles" id="vision">
+      <div class="eyebrow">OUR APPROACH</div><h2>Ambition, grounded<br>in <span>engineering.</span></h2>
+      <div class="principle-grid">
+        <div><b>01</b><h3>Build with intention</h3><p>Start with real problems and clear product goals.</p></div>
+        <div><b>02</b><h3>Respect the user</h3><p>Put privacy, transparency and user control first.</p></div>
+        <div><b>03</b><h3>Test before release</h3><p>Be honest about what is experimental, ready or supported.</p></div>
+        <div><b>04</b><h3>Keep exploring</h3><p>Make room for research, iteration and new ideas.</p></div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div><div class="eyebrow">THE NEXT CHAPTER</div><h2>Ideas start<br><span>somewhere.</span></h2></div>
+      <div class="contact-side"><p>REXIN is building its foundation. Follow the ecosystem as products, research and capabilities take shape.</p><a class="button button-primary" href="mailto:hello@rexin.example">Contact REXIN <span>↗</span></a><small>Replace this placeholder email before publishing.</small></div>
     </section>
   </main>
 
-  <footer>
-    <a class="logo" href="#home">REXIN<span>.</span></a>
-    <p>TECHNOLOGY. ENHANCED.</p>
-    <small>© 2026 REXIN. All rights reserved.</small>
-  </footer>
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">R</span><span>REXIN</span></a><span>TECHNOLOGY. REIMAGINED.</span><span>© <span id="year"></span> REXIN. All rights reserved.</span></footer>
+  <script src="script.js"></script>
 </body>
 </html>
